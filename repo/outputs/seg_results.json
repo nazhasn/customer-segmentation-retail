@@ -1,0 +1,34 @@
+{
+  "Loyal Premium": {
+    "N": 577,
+    "share": 15.2,
+    "recency": 44.6,
+    "frequency": 83.3,
+    "monetary": 7605.5,
+    "rev_pct": 65.5
+  },
+  "Price-Sensitive": {
+    "N": 1856,
+    "share": 48.8,
+    "recency": 87.9,
+    "frequency": 41.0,
+    "monetary": 1057.4,
+    "rev_pct": 29.3
+  },
+  "Occasional Buyers": {
+    "N": 859,
+    "share": 22.6,
+    "recency": 159.5,
+    "frequency": 10.6,
+    "monetary": 324.4,
+    "rev_pct": 4.2
+  },
+  "Dormant / At-Risk": {
+    "N": 508,
+    "share": 13.4,
+    "recency": 367.2,
+    "frequency": 5.5,
+    "monetary": 136.4,
+    "rev_pct": 1.0
+  }
+}

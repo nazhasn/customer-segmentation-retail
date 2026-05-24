@@ -1,0 +1,80 @@
+{
+  "km_sil": 0.4767,
+  "km_db": 0.7458,
+  "kmed_sil": 0.4763,
+  "kmed_db": 0.7464,
+  "ari_km_kmed": 0.9792,
+  "stability_sil_mean": 0.4767,
+  "stability_sil_std": 0.0001,
+  "stability_sil_min": 0.4765,
+  "stability_ari_mean": 0.997,
+  "stability_ari_std": 0.0037,
+  "stability_ari_min": 0.9881,
+  "anova": {
+    "F_R": 4131.57,
+    "p_R": 0.0,
+    "F_F": 3964.61,
+    "p_F": 0.0,
+    "F_M": 14086.69,
+    "p_M": 0.0,
+    "eta_R": 0.7655,
+    "eta_F": 0.7581,
+    "eta_M": 0.9176
+  },
+  "stability": {
+    "sil_mean": 0.4767,
+    "sil_std": 7e-05,
+    "sil_min": 0.4765,
+    "ari_mean": 0.997,
+    "ari_std": 0.0037,
+    "ari_min": 0.9881
+  },
+  "hc": {
+    "ari": 0.7559,
+    "sil": 0.438
+  },
+  "centroids": {
+    "Recency_mean": {
+      "Dormant / At-Risk": 367.22,
+      "Loyal Premium": 44.64,
+      "Occasional Buyers": 159.5,
+      "Price-Sensitive": 87.9
+    },
+    "Recency_std": {
+      "Dormant / At-Risk": 82.53,
+      "Loyal Premium": 28.74,
+      "Occasional Buyers": 63.13,
+      "Price-Sensitive": 45.87
+    },
+    "Frequency_mean": {
+      "Dormant / At-Risk": 5.53,
+      "Loyal Premium": 83.32,
+      "Occasional Buyers": 10.58,
+      "Price-Sensitive": 41.02
+    },
+    "Frequency_std": {
+      "Dormant / At-Risk": 3.4,
+      "Loyal Premium": 19.58,
+      "Occasional Buyers": 4.6,
+      "Price-Sensitive": 16.58
+    },
+    "Monetary_mean": {
+      "Dormant / At-Risk": 136.36,
+      "Loyal Premium": 7605.53,
+      "Occasional Buyers": 324.43,
+      "Price-Sensitive": 1057.4
+    },
+    "Monetary_std": {
+      "Dormant / At-Risk": 80.48,
+      "Loyal Premium": 1774.36,
+      "Occasional Buyers": 178.16,
+      "Price-Sensitive": 394.46
+    },
+    "N": {
+      "Dormant / At-Risk": 508,
+      "Loyal Premium": 577,
+      "Occasional Buyers": 859,
+      "Price-Sensitive": 1856
+    }
+  }
+}
